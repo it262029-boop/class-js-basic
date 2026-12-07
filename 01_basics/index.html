@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01_basics</title>
+</head>
+
+<body>
+    <h1>JavaScript基礎</h1>
+    <p>開発者ツールのConsole（コンソール）を開いて結果を確認してください。</p>
+
+    <script>
+        //一行コメント
+
+        /*複数行
+        コメント*/
+
+        // コンソール
+        console.log('Hello JavaScript!', 123);
+        console.warn('warn');
+        console.error('error');
+        console.log('こんにちはああ')
+        console.table(['apple', 'banana']);
+
+
+        //変数
+        let name;
+        // 例:let if;(変数名に予約名は使えない)
+        /* 同じ名前は使えない(再宣言)
+     let name = 'mini;' */
+
+        console.log(name);
+        name = 'inoue';
+        console.log(name);
+
+        //  varは使わない（再宣言ができてしまうため）
+        // = は代入、等しいは ==
+
+        /* let で変数を宣言しただけで初期値を代入していない時、undefined */
+
+
+        /*
+     どれがエラーに？？
+          1.let $price = 120;
+          2. let newCount;
+          3. let class = 'webdesign';
+          4. const _age01 = 40;
+          5. const get_value;
+
+          A.  3:classは予約名なのでばつ　　5:constは値を宣言しなければならない。
+          */
+
+
+        //   演算子
+        console.log(6 + 9);
+        console.log(10 - 15);
+        console.log(3 * 7);
+        console.log(10 / 5 + 3);
+        console.log(7 % 3);
+        console.log(3 ** 2);
+
+        // 変数による計算
+        let x = 1;
+        x = x + 1;
+        // x＋１だけでは変数の値は変わらない。必ず計算結果を代入する。
+        console.log(x);
+
+        // 自己代入
+        x += 100;
+        console.log(x);
+        // インクリメント
+        x++;
+        console.log(x);
+        // ++x;は結果が変わるので少し違う
+
+        // デクリメント
+        x--;
+        console.log(x);
+
+
+        /*
+        計算しよう
+         Q1.
+            console.log('Q1', 14 % 4); // 出力: 【 2 】
+
+         Q2.
+            console.log('Q2', 2 ** 4); // 出力: 【 16 】
+
+         Q3.
+            let a = 15;
+            a += 7;
+            console.log('Q3', a); // 出力: 【 22 】
+
+         Q4.
+            const b = 3;
+            b /= 3;
+            console.log('Q4', b); // 出力: 【 エラー 】！！constは変えられない
+
+         Q5.
+            let count = 10;
+            count++;
+            count++;
+            count--;
+            console.log('Q5', count); // 出力: 【 11 】
+            */
+
+
+
+        // データ型
+
+        /*
+         文字　String 　" "
+         数値　Number 　12
+         真偽　Boolean　true,false
+         */
+
+        //  データの型を調べる
+        console.log(typeof 'Hello');
+        // xの中にどんな値が入っているか調べる
+        console.log(typeof x);
+
+        // 結合
+        console.log('tri' + 'dent');
+        console.log(10 + 'dent');
+        console.log(x + 'dent');
+        console.log(x + 'px');
+
+
+        // テンプレートリテラル
+        const person = `inoue`;
+        const points = 120;
+
+        console.log(`こんにちは、${person}さん。
+        点数は${points / 2}です。`);
+
+
+
+    </script>
+
+</body>
+
+</html>
